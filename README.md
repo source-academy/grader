@@ -1,7 +1,7 @@
 # Source Academy Autograder Component
 
-[![Build_status](https://travis-ci.org/source-academy/grader.svg?branch=master)](https://travis-ci.org/source-academy/grader)
-[![Coverage](https://coveralls.io/repos/github/source-academy/grader/badge.svg?branch=master)](https://coveralls.io/github/source-academy/grader?branch=master)
+[![Build_status](https://travis-ci.org/source-academy/grader.svg?branch=main)](https://travis-ci.org/source-academy/grader)
+[![Coverage](https://coveralls.io/repos/github/source-academy/grader/badge.svg?branch=main)](https://coveralls.io/github/source-academy/grader?branch=main)
 
 Needs Node 24 (the version in `.node-version`; see the [Node.js version](https://docs.sourceacademy.org/developer/node-version) page). The Lambda that runs it follows the same page.
 
