@@ -7,9 +7,11 @@ on:
   push:
     branches:
       - master
+      - main
   pull_request:
     branches:
       - master
+      - main
 
 jobs:
   format-check:
@@ -74,17 +76,17 @@ jobs:
         run: yarn install --immutable
 
       - name: Run tests
-        if: github.event_name != 'push' || github.ref != 'refs/heads/master'
+        if: github.event_name != 'push' || (github.ref != 'refs/heads/master' && github.ref != 'refs/heads/main')
         run: yarn test
 
       # Coverage is measured, and sent to Coveralls, only for what is merged: instrumenting slows the
       # tests, some of which have timing limits, so pull requests run them plain.
       - name: Run tests with coverage
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main')
         run: yarn test --coverage --coverageReporters=lcov
 
       - name: Upload coverage to Coveralls
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main')
         uses: coverallsapp/github-action@v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
