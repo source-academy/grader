@@ -15,7 +15,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "@sourceacademy/conductor": "^0.8.3"
+    "@sourceacademy/conductor": "^1.0.0"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
@@ -42,7 +42,7 @@
           "tsconfig": {
             "allowJs": true,
             "module": "commonjs",
-            "target": "es2020",
+            "target": "es2022",
             "esModuleInterop": true,
             "moduleResolution": "node10",
             "ignoreDeprecations": "6.0",
