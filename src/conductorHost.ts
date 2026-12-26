@@ -91,8 +91,9 @@ export const runInEvaluator: EvaluatorRunner = async (evaluator, fileName, progr
     // A Node worker has no addEventListener, and the conduit transfers message ports.
     const link = {
       postMessage: (message: unknown, transfer: never) => worker.postMessage(message, transfer),
-      addEventListener: (_: string, listener: (event: { data: unknown }) => void) => {
-        worker.on('message', data => listener({ data }))
+      addEventListener: (type: string, listener: (event: { data: unknown }) => void) => {
+        // the conduit also listens for `error` and `messageerror`, which a worker's messages are not
+        if (type === 'message') worker.on('message', data => listener({ data }))
       },
     }
 
@@ -127,8 +128,8 @@ export const runInEvaluator: EvaluatorRunner = async (evaluator, fileName, progr
         received++
         done()
       }
-      // The evaluator is ready again when it has run the file. Output, result and error ride their own
-      // channels, which are not ordered against the status: the status says how many of them the
+      // The evaluator is ready again when it has run the file. Output, result and error ride one
+      // channel, which is not ordered against the status: the status says how many of them the
       // evaluator sent (`sentCount`), and the run is over when that many have arrived.
       receiveStatusUpdate(status: number, isActive: boolean, sentCount?: number) {
         if (status === RunnerStatus.EVAL_READY && isActive) {
@@ -139,6 +140,12 @@ export const runInEvaluator: EvaluatorRunner = async (evaluator, fileName, progr
       }
     }
     const conduit = new Conduit(link as never, true)
+    // A failed connection (an evaluator on another protocol, or a garbled one) is the evaluator's
+    // failure, not the program's, and nothing more will come of the run.
+    const failed = (error: Error) =>
+      finish({ failure: `The evaluator did not connect: ${error.message}` })
+    conduit.ready.catch(failed)
+    conduit.onConnectionError(failed)
     const host = conduit.registerPlugin(Host as never) as unknown as {
       startEvaluator(f: string): void
     }

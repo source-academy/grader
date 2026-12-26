@@ -368,4 +368,12 @@ describe('the host', () => {
     expect(run.results).toStrictEqual([42, undefined])
     expect(run.errors).toEqual(['boom'])
   })
+
+  it('reports an evaluator that cannot connect as its failure, at once', async () => {
+    const script = path.join(__dirname, 'fixtures', 'garbled-evaluator.js')
+    const run = await runInEvaluator({ script, env: {} }, '/main.x', 'ignored', 20000)
+    expect(run.failure).toContain('The evaluator did not connect')
+    expect(run.timedOut).toBe(false)
+    expect(run.results).toEqual([])
+  })
 })

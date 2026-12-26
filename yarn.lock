@@ -836,10 +836,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sourceacademy/conductor@npm:^0.8.3":
-  version: 0.8.3
-  resolution: "@sourceacademy/conductor@npm:0.8.3"
-  checksum: 10c0/25a35004fd92abc3f9342c1928a6be884388d3a8465cdc26491ccf56566121dd7a68a0c305defe668dfe7b96eebe61e93059631f80a92e0d9a4dc2775090f3e5
+"@sourceacademy/conductor@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@sourceacademy/conductor@npm:1.0.0"
+  checksum: 10c0/6dce1a2b289c78810f3e39f072af06829deaebd2042fc45ee6aa5c9c4cab6e308c316c6ab797ac7f37d4122a85ed067f3bc466e8f9dc3a4897f013260d78baca
   languageName: node
   linkType: hard
 
@@ -1785,7 +1785,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "grader@workspace:."
   dependencies:
-    "@sourceacademy/conductor": "npm:^0.8.3"
+    "@sourceacademy/conductor": "npm:^1.0.0"
     "@types/jest": "npm:^29.5.14"
     "@types/node": "npm:^24"
     cross-env: "npm:^10.1.0"
