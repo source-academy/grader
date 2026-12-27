@@ -1,0 +1,74 @@
+{
+  "ocaml/ocaml-toplevel.js": {
+    "url": "https://source-academy.github.io/ocaml-slang/ocaml-toplevel.js",
+    "sha256": "3ae55c9b49e9de064139950c592b1c44ac8695f8b07abc051d9e2a513715ab84",
+    "deployedCommit": "309df2f52bd9de80ab0731ff717a711394d7be9f",
+    "fetchedAt": "2026-12-27T15:10:51.974Z"
+  },
+  "ocaml/OCamlEvaluator.js": {
+    "url": "https://source-academy.github.io/ocaml-slang/OCamlEvaluator.js",
+    "sha256": "5b4cde007d04478f39db0b9af67aa74a0137734cb60908e67b21efba9f619dc8",
+    "deployedCommit": "309df2f52bd9de80ab0731ff717a711394d7be9f",
+    "fetchedAt": "2026-12-27T15:10:51.965Z"
+  },
+  "python/Py2JsEvaluator1.js": {
+    "url": "https://source-academy.github.io/py-slang/Py2JsEvaluator1.js",
+    "sha256": "e7dc475954bebfe0ec972893ae3d53ce594198cee39d645a7eade140d82b424f",
+    "deployedCommit": "b475a54cf674cd2dd32fbfb6a9ab7d205b9a3a41",
+    "fetchedAt": "2026-12-27T15:11:00.796Z"
+  },
+  "python/Py2JsEvaluator2.js": {
+    "url": "https://source-academy.github.io/py-slang/Py2JsEvaluator2.js",
+    "sha256": "fada39e3848a960ab765e5c3deee12b3dbce92f0b169b94ea9ae6558a1811006",
+    "deployedCommit": "b475a54cf674cd2dd32fbfb6a9ab7d205b9a3a41",
+    "fetchedAt": "2026-12-27T15:11:00.798Z"
+  },
+  "python/Py2JsEvaluator3.js": {
+    "url": "https://source-academy.github.io/py-slang/Py2JsEvaluator3.js",
+    "sha256": "cc42d9908169d2d759bdea077e21457301920934c48c9f531bb248337e65a005",
+    "deployedCommit": "b475a54cf674cd2dd32fbfb6a9ab7d205b9a3a41",
+    "fetchedAt": "2026-12-27T15:11:00.799Z"
+  },
+  "python/Py2JsEvaluator4.js": {
+    "url": "https://source-academy.github.io/py-slang/Py2JsEvaluator4.js",
+    "sha256": "8d435b7a157a3b88390143eefbbe241f545ea95c3707d7d12853812e4c4357b8",
+    "deployedCommit": "b475a54cf674cd2dd32fbfb6a9ab7d205b9a3a41",
+    "fetchedAt": "2026-12-27T15:11:00.800Z"
+  },
+  "python/TypedPy2JsEvaluator4.js": {
+    "url": "https://source-academy.github.io/py-slang/TypedPy2JsEvaluator4.js",
+    "sha256": "17d405e63dd08ab92247579acbf19fecdad70a24110a8a218b6b191b2051be8d",
+    "deployedCommit": "b475a54cf674cd2dd32fbfb6a9ab7d205b9a3a41",
+    "fetchedAt": "2026-12-27T15:11:00.801Z"
+  },
+  "python/TypedPy4Checker.js": {
+    "url": "https://source-academy.github.io/py-slang/TypedPy4Checker.js",
+    "sha256": "8e03d5b72d708e4cb1fcabb17e8d9e3cf3cc704296aa15ab45e896d5699764ba",
+    "deployedCommit": "b475a54cf674cd2dd32fbfb6a9ab7d205b9a3a41",
+    "fetchedAt": "2026-12-27T15:11:00.805Z"
+  },
+  "source/SourceEvaluator1.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator1.js",
+    "sha256": "adc2389bbd5e097a540fdb579163c9583bcebbd6279017a46de719976a3506e8",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.268Z"
+  },
+  "source/SourceEvaluator2.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator2.js",
+    "sha256": "576c6252bb2f98ae6b13b76c67711cbb58f1de5617d81ab5e0663924ebbc0665",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.277Z"
+  },
+  "source/SourceEvaluator3.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator3.js",
+    "sha256": "9885bca3cf6adc3aca007007217d4e3c5318c0e15a294bf8cd776e206be9a495",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.278Z"
+  },
+  "source/SourceEvaluator4.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator4.js",
+    "sha256": "1ff6823947f09948ebd910b17e773c2c319172a1a3a003101d4a2d227b1d1f1a",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.279Z"
+  }
+}
