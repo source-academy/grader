@@ -3,7 +3,7 @@
 
 export type Library = {
   // The backend grader's language and evaluator, by their ids in the language directory
-  // (source-academy/backend#1387, #1391). The evaluator must be one the grader has vendored
+  // The evaluator must be one the grader has vendored
   // (vendor/evaluators/manifest.json). The event has more (`chapter`, `runtime`, `userLibrary`, ...):
   // the grader does not read it.
   language?: string | null
