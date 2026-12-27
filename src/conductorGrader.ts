@@ -44,7 +44,7 @@ export type ManifestEntry = {
   files?: Record<string, string>
   // Milliseconds that a run may take on top of `TIMEOUT` for the evaluator to start, which the
   // default (`EVALUATOR_STARTUP_ALLOWANCE`) may not cover: py-slang's Typed evaluator starts a type
-  // checker first (the grader used to allow that 15 s). Absent: the default.
+  // checker first. Absent: the default.
   startupAllowanceMs?: number
   // What a testcase's answer is compared with: `output`, the last line that the program prints (the
   // default), or `result`, the value that the evaluator sends as the result of the program (the value
