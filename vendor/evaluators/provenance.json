@@ -1,0 +1,38 @@
+{
+  "ocaml/ocaml-toplevel.js": {
+    "url": "https://source-academy.github.io/ocaml-slang/ocaml-toplevel.js",
+    "sha256": "3ae55c9b49e9de064139950c592b1c44ac8695f8b07abc051d9e2a513715ab84",
+    "deployedCommit": "309df2f52bd9de80ab0731ff717a711394d7be9f",
+    "fetchedAt": "2026-12-27T15:10:51.974Z"
+  },
+  "ocaml/OCamlEvaluator.js": {
+    "url": "https://source-academy.github.io/ocaml-slang/OCamlEvaluator.js",
+    "sha256": "5b4cde007d04478f39db0b9af67aa74a0137734cb60908e67b21efba9f619dc8",
+    "deployedCommit": "309df2f52bd9de80ab0731ff717a711394d7be9f",
+    "fetchedAt": "2026-12-27T15:10:51.965Z"
+  },
+  "source/SourceEvaluator1.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator1.js",
+    "sha256": "adc2389bbd5e097a540fdb579163c9583bcebbd6279017a46de719976a3506e8",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.268Z"
+  },
+  "source/SourceEvaluator2.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator2.js",
+    "sha256": "576c6252bb2f98ae6b13b76c67711cbb58f1de5617d81ab5e0663924ebbc0665",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.277Z"
+  },
+  "source/SourceEvaluator3.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator3.js",
+    "sha256": "9885bca3cf6adc3aca007007217d4e3c5318c0e15a294bf8cd776e206be9a495",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.278Z"
+  },
+  "source/SourceEvaluator4.js": {
+    "url": "https://source-academy.github.io/js-slang/SourceEvaluator4.js",
+    "sha256": "1ff6823947f09948ebd910b17e773c2c319172a1a3a003101d4a2d227b1d1f1a",
+    "deployedCommit": "66e9e86cef787102c38791b731b3acf185847aee",
+    "fetchedAt": "2026-12-27T15:11:12.279Z"
+  }
+}
