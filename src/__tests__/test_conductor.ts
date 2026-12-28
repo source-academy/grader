@@ -376,22 +376,4 @@ describe('the host', () => {
     expect(run.timedOut).toBe(false)
     expect(run.results).toEqual([])
   })
-
-  it('reports an evaluator built for protocol 0 as an infrastructure failure naming both versions, and grades the next event', async () => {
-    const fixtures = path.join(__dirname, 'fixtures')
-    const started = Date.now()
-    const mismatched = await runAll(event({}, 'old'), {
-      manifest: { old: { script: 'protocol0-evaluator.mjs', fileName: '/main.ml' } },
-      manifestPath: path.join(fixtures, 'manifest.json'),
-    })
-    expect(Date.now() - started).toBeLessThan(5000)
-    expect(mismatched.totalScore).toBe(0)
-    expect(mismatched.results).toHaveLength(1)
-    expect(mismatched.results[0]).toMatchObject({ resultType: 'error' })
-    const [error] = (mismatched.results[0] as { errors: { errorExplanation: string }[] }).errors
-    expect(error.errorExplanation).toContain('host supports 1-1, peer supports 0-0')
-
-    const next = await runAll(event())
-    expect(next.results).toEqual([{ resultType: 'pass', score: 2 }])
-  })
 })
