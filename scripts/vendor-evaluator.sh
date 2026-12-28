@@ -4,9 +4,6 @@
 # vendor/evaluators/<dir>, so that grading does not depend on the network. Then add or update the
 # evaluator's entry in vendor/evaluators/manifest.json (see conductorGrader.ts for its fields).
 #
-# Each file's SHA-256, URL, fetch time and the commit of the latest GitHub Pages deployment of its
-# repository (read with `gh`; "unknown" without it) go to vendor/evaluators/provenance.json.
-#
 #   scripts/vendor-evaluator.sh <dir> <base-url> <file>...
 #   scripts/vendor-evaluator.sh ocaml https://source-academy.github.io/ocaml-slang OCamlEvaluator.js ocaml-toplevel.js
 
