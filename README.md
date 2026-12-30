@@ -1,13 +1,12 @@
 # Source Academy Autograder Component
 
-[![Build_status](https://travis-ci.org/source-academy/grader.svg?branch=main)](https://travis-ci.org/source-academy/grader)
-[![Coverage](https://coveralls.io/repos/github/source-academy/grader/badge.svg?branch=main)](https://coveralls.io/github/source-academy/grader?branch=main)
+[![CI](https://github.com/source-academy/grader/actions/workflows/ci.yml/badge.svg)](https://github.com/source-academy/grader/actions/workflows/ci.yml)
 
 Needs Node 24 (the version in `.node-version`; see the [Node.js version](https://docs.sourceacademy.org/developer/node-version) page). The Lambda that runs it follows the same page.
 
 Documentation: <https://docs.sourceacademy.org>.
 
-The grader is a component of the [Cadet backend](https://github.com/source-academy/cadet). It knows no language. The grader,
+The grader is a component of the [Source Academy backend](https://github.com/source-academy/backend). It knows no language. The grader,
 
 1. Receives a JSON event from the backend, which names the [conductor](https://github.com/source-academy/conductor) evaluator that grades the question (`library.evaluator`, an id in the [language directory](https://github.com/source-academy/language-directory)),
 2. For each testcase, concatenates the prepend, student, postpend and testcase programs into one program, and runs it in that evaluator, in a worker thread,
